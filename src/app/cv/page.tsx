@@ -188,15 +188,6 @@ export default function CVPage() {
               </div>
               <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2024</span>
             </div>
-            <div className="flex justify-between items-start gap-6">
-              <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Apologetics Youth Conference: Venice, FL</p>
-                <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
-                  Two-day youth apologetics event; sessions in development
-                </p>
-              </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2026</span>
-            </div>
           </div>
         </section>
 
