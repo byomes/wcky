@@ -171,16 +171,17 @@ export default function CVPage() {
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
                 <p className="text-[15px] font-semibold text-gray-900 leading-snug">Conference Instructor</p>
-                <p className="text-[14px] text-gray-700 font-medium">Defending the Faith Conference: Philadelphia, PA</p>
+                <p className="text-[14px] text-gray-700 font-medium">NEYCLA Youth &amp; Children's Leadership Conference: Bergenfield, NJ</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
-                  Three sessions: Introduction to Worldviews · Apologetics in Ministry · Christ in Culture
+                  Two-day overnight conference at Mercy Church; Friday keynote to youth and children's leaders, Saturday breakout session for youth leadership
                 </p>
               </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2024</span>
+              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2023</span>
             </div>
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Defending the Faith Conference: Philadelphia, PA</p>
+                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Conference Instructor</p>
+                <p className="text-[14px] text-gray-700 font-medium">Defending the Faith Conference: Philadelphia, PA</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
                   Three sessions: Introduction to Worldviews · Apologetics in Ministry · Christ in Culture
                 </p>
@@ -207,10 +208,10 @@ export default function CVPage() {
               Yomes, William C.K. <em>He Is Risen: Resurrection Evidence Before the Gospels.</em> Doug Taylor, ed. Self-published, 2023.
             </p>
             <p className="text-[14.5px] leading-relaxed text-gray-800">
-              Yomes, William C.K. <em>The Wrong Jesus: When the Worship Is Real But the Jesus Is Wrong.</em> Projected 2026.
+              Yomes, William C.K. <em>The Wrong Jesus: When the Worship Is Real But the Jesus Is Wrong.</em> Self-published, 2026.
             </p>
             <p className="text-[14.5px] leading-relaxed text-gray-800">
-              Yomes, William C.K. <em>Invisible Idols: The Hidden Gods Shaping Your Story.</em> Projected 2026.
+              Yomes, William C.K. <em>Guardrails: Biblical Navigation for an AI-Driven Age.</em> Projected 2027.
             </p>
           </div>
         </section>
