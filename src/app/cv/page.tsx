@@ -170,23 +170,23 @@ export default function CVPage() {
             </div>
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Conference Instructor</p>
-                <p className="text-[14px] text-gray-700 font-medium">NEYCLA Youth &amp; Children's Leadership Conference: Bergenfield, NJ</p>
+                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Apologetics Conference Instructor</p>
+                <p className="text-[14px] text-gray-700 font-medium">Defending the Faith Conference: Philadelphia, PA</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
-                  Two-day overnight conference at Mercy Church; Friday keynote to youth and children's leaders, Saturday breakout session for youth leadership
+                  Apologetics instruction in three sessions: Introduction to Worldviews · Apologetics in Ministry · Christ in Culture
                 </p>
               </div>
               <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2023</span>
             </div>
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Conference Instructor</p>
-                <p className="text-[14px] text-gray-700 font-medium">Defending the Faith Conference: Philadelphia, PA</p>
+                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Apologetics Instructor</p>
+                <p className="text-[14px] text-gray-700 font-medium">NEYCLA Children&apos;s &amp; Youth Workers Conference: Bergenfield, NJ</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
-                  Three sessions: Introduction to Worldviews · Apologetics in Ministry · Christ in Culture
+                  Overnight conference at Mercy Church. Taught apologetics in children&apos;s and youth ministry: Friday keynote on engaging culture with the defense of the faith, and a Saturday apologetics breakout for youth leadership
                 </p>
               </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2024</span>
+              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2023</span>
             </div>
           </div>
         </section>
