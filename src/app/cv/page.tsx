@@ -113,15 +113,6 @@ export default function CVPage() {
           <div className="space-y-6">
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Founder, Adelphos Academy</p>
-                <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
-                  Adelphos Academy is a digital discipleship platform offering structured theological and apologetics content to individual learners and local churches globally. Developed to extend theological education beyond the walls of formal institutions, its curriculum is actively used in partnership with pastor networks in Uganda to support theological formation and ministry development.
-                </p>
-              </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2024–Present</span>
-            </div>
-            <div className="flex justify-between items-start gap-6">
-              <div className="flex-1">
                 <p className="text-[15px] font-semibold text-gray-900 leading-snug">Founder &amp; Lead Apologist</p>
                 <p className="text-[14px] text-gray-700 font-medium">Faith Makes Sense: Nonprofit Apologetics Ministry</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
@@ -226,13 +217,6 @@ export default function CVPage() {
               <div>
                 <p className="text-[15px] font-semibold text-gray-900">Faith Makes Sense</p>
                 <p className="text-[13.5px] text-gray-600">Founder, Nonprofit Apologetics Organization</p>
-              </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>Present</span>
-            </div>
-            <div className="flex justify-between items-start gap-6">
-              <div>
-                <p className="text-[15px] font-semibold text-gray-900">Adelphos Academy</p>
-                <p className="text-[13.5px] text-gray-600">Founder, Digital Theological Institution</p>
               </div>
               <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>Present</span>
             </div>
