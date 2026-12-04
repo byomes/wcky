@@ -113,7 +113,7 @@ export default function AboutPage() {
                 >
                   View Books
                 </Link>
-                <a href="mailto:me@williamckyomes.com" className="inline-flex items-center justify-center px-8 py-4 bg-gold-500 text-white text-sm font-bold tracking-wide uppercase hover:bg-gold-400 transition-colors duration-200">
+                <a href="mailto:bill@williamckyomes.com" className="inline-flex items-center justify-center px-8 py-4 bg-gold-500 text-white text-sm font-bold tracking-wide uppercase hover:bg-gold-400 transition-colors duration-200">
                   Get in Touch
                 </a>
               </div>

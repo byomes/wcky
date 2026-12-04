@@ -117,10 +117,10 @@ export default function LoginForm({ error: initialError }: LoginFormProps) {
           <p className="mt-8 text-slate-500 text-sm text-center">
             Don&apos;t have access? Contact{' '}
             <a
-              href="mailto:me@williamckyomes.com"
+              href="mailto:bill@williamckyomes.com"
               className="text-gold-600 hover:text-gold-500 transition-colors"
             >
-              me@williamckyomes.com
+              bill@williamckyomes.com
             </a>
           </p>
         </div>
