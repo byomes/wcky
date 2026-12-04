@@ -37,11 +37,6 @@ const links = [
     external: true,
   },
   {
-    label: 'Adelphos Academy',
-    href: 'https://adelphosacademy.com',
-    external: true,
-  },
-  {
     label: 'Faith Makes Sense',
     href: 'https://faithmakessense.com',
     external: true,

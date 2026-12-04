@@ -74,9 +74,8 @@ export default function AboutPage() {
                   He holds a Master&apos;s Degree in Apologetics from Luther
                   Rice College and Seminary and a Doctor of Ministry in Theology
                   and Apologetics from Liberty University. Through Faith Makes
-                  Sense he oversees Adelphos Academy, an online theological
-                  education platform, and provides training to a pastor training
-                  network in Uganda.
+                  Sense he provides training to a pastor training network in
+                  Uganda.
                 </p>
                 <p>
                   He writes theology for the church, including{' '}
