@@ -202,10 +202,13 @@ export default function CVPage() {
         <section className="mb-9">
           <SectionHeading>Research Interests</SectionHeading>
           <p className="text-[15px] leading-relaxed text-gray-700">
-            Christian apologetics · Resurrection studies · Theological education in digital contexts · Biblical theology · Christian ethics · Ministry formation
+            Christian apologetics · Resurrection studies · Theological education in digital contexts · Biblical theology · Christian ethics · Theological ethics of artificial intelligence · Ministry formation
           </p>
           <p className="text-[14.5px] leading-relaxed text-gray-700 mt-3">
-            Utilizing learning management systems for global theological education, building the infrastructure, course architecture, and digital curriculum from the ground up.
+            Expanding access to theological education for pastors and church leaders in under-resourced regions through digital delivery.
+          </p>
+          <p className="text-[14.5px] leading-relaxed text-gray-700 mt-3">
+            Examining the theologically grounded and ethical use of artificial intelligence in the Christian life and ministry, including discernment, accountability, and the limits of AI in pastoral and teaching work.
           </p>
         </section>
 
