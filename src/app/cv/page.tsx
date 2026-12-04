@@ -113,6 +113,13 @@ export default function CVPage() {
           <div className="space-y-6">
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
+                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Lead Pastor</p>
+                <p className="text-[14px] text-gray-700 font-medium">Catalyst Community Church: Wilmington, DE</p>
+              </div>
+              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2022–Present</span>
+            </div>
+            <div className="flex justify-between items-start gap-6">
+              <div className="flex-1">
                 <p className="text-[15px] font-semibold text-gray-900 leading-snug">Founder &amp; Lead Apologist</p>
                 <p className="text-[14px] text-gray-700 font-medium">Faith Makes Sense: Nonprofit Apologetics Ministry</p>
                 <p className="text-[13.5px] text-gray-600 mt-1 leading-relaxed">
@@ -120,13 +127,6 @@ export default function CVPage() {
                 </p>
               </div>
               <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2021–Present</span>
-            </div>
-            <div className="flex justify-between items-start gap-6">
-              <div className="flex-1">
-                <p className="text-[15px] font-semibold text-gray-900 leading-snug">Lead Pastor</p>
-                <p className="text-[14px] text-gray-700 font-medium">Catalyst Community Church: Wilmington, DE</p>
-              </div>
-              <span className="text-[13px] text-gray-500 whitespace-nowrap mt-0.5" style={{ fontFamily: 'var(--font-jost, system-ui, sans-serif)' }}>2022–Present</span>
             </div>
             <div className="flex justify-between items-start gap-6">
               <div className="flex-1">
