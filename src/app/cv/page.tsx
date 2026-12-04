@@ -73,7 +73,7 @@ export default function CVPage() {
           >
             <span>williamckyomes.com</span>
             <span className="text-gray-300">|</span>
-            <span>me@williamckyomes.com</span>
+            <span>bill@williamckyomes.com</span>
           </div>
           <CvDownloadButton />
         </div>
