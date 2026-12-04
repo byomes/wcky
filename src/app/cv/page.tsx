@@ -145,8 +145,8 @@ export default function CVPage() {
           </div>
         </section>
 
-        {/* Teaching Experience */}
-        <section className="mb-9">
+        {/* Teaching Experience (starts page 2 in the PDF) */}
+        <section className="mb-9 cv-break-before">
           <SectionHeading>Teaching Experience</SectionHeading>
           <div className="space-y-6">
             <div className="flex justify-between items-start gap-6">
