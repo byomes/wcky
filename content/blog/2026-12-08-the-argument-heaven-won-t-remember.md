@@ -1,0 +1,24 @@
+---
+title: "The Argument Heaven Won't Remember"
+date: "2026-12-08"
+slug: "the-argument-heaven-won-t-remember"
+category: "Teaching"
+categories: ["Teaching"]
+excerpt: "Paul names two women in a single sentence and asks them to do something remarkably specific: be of the same mind in the Lord. We do not know what Euodia and ..."
+---
+
+Paul names two women in a single sentence and asks them to do something remarkably specific: be of the same mind in the Lord. We do not know what Euodia and Syntyche were arguing about. Paul never tells us, and that omission is worth noticing, because it means the point of this passage was never about the content of their disagreement. It was about what their disagreement was doing to the church that watched it unfold.
+
+These were not new believers with something to learn about handling conflict gracefully. Paul describes them as women who had contended at his side in the cause of the gospel, ministry partners who had done real, costly work for the church at Philippi. Whatever came between them, it happened to two mature, respected leaders, the kind of people a congregation looks to for an example. That detail matters, because it means unresolved conflict is not a problem reserved for immature believers who have not yet learned better. It can settle into the relationships of people who have served faithfully for years.
+
+Paul's response is instructive precisely because of what he does not do. He does not pick a side. He does not explain who was right. He asks a third party, someone he calls his true companion, to help these women reach agreement, and he grounds the appeal in a phrase that carries the weight of the entire letter: in the Lord. Their disagreement was not going to be solved by one of them winning. It was going to be solved by both of them remembering whose kingdom they actually belonged to.
+
+This is worth sitting with, because most conflict between believers gets handled as though winning the argument is the goal. Somebody has to be right, and once that is established, the matter is closed. Paul offers a different frame entirely. Being of the same mind in the Lord does not mean one woman capitulates to the other's position. It means both of them locate their unity somewhere neither disagreement can reach: the shared hope of resurrection that Paul has spent the entire letter building toward. The argument might never actually get resolved in the sense of someone conceding they were wrong. The relationship can be restored anyway, because the relationship was never supposed to rest on agreement in the first place.
+
+We tend to assume the opposite. We assume that unresolved disagreement guarantees unresolved relationship, that two people cannot be at peace with each other until the actual dispute gets settled. Scripture does not support that assumption. Two believers who disagree, sometimes permanently, about a secondary matter can still walk in genuine unity, provided both of them are actually oriented toward Christ rather than toward being proven correct. The unity was never contingent on the argument's outcome. It was contingent on both parties remembering what actually held them together.
+
+Notice too that Paul does not let this stay private between two individuals. He brings in a third person specifically to help. This cuts hard against how most of us actually handle conflict with other believers. We tend to either avoid it entirely, letting resentment calcify quietly for years, or we escalate it publicly, drawing others into taking sides until the disagreement becomes the whole congregation's problem. Paul does neither. He asks for direct, personal help, someone trusted enough to walk both women toward reconciliation without turning the conflict into a spectacle. If you have a disagreement with a fellow believer that has hardened into distance, the answer is rarely to let it sit indefinitely, and it is rarely to broadcast it to everyone around you. It is to ask someone you trust to help you actually work it out.
+
+Here is the question this passage forces us to ask honestly. Is there a disagreement in your life with another believer, a grudge that has quietly calcified, a relationship that has gone cold over something that felt enormous at the time it started. Paul's instruction was never contingent on someone eventually admitting fault. It was contingent on both people remembering that their shared citizenship in heaven outweighs whatever divided them here. Somewhere down the road, when we are both standing in the presence of the King we actually serve, the argument that feels so significant right now will not matter. The question worth asking is why we are waiting until then to let it go.
+
+*Dr. William C.K. Yomes is the founding apologist of Faith Makes Sense and the Senior Pastor of Catalyst Community Church in Wilmington, Delaware. This article is part of his ongoing teaching ministry at Catalyst Community Church.*
