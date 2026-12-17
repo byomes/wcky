@@ -46,11 +46,11 @@ export default function HomePage() {
       <section className="relative bg-navy-950 overflow-hidden">
         <div className="relative w-full h-[70vh] lg:h-screen">
           <Image
-            src="/images/Bill-HeroRC2.png"
+            src="/images/Bill-Hero-2026.jpg"
             alt="Dr. William C.K. Yomes"
             fill
             priority
-            className="object-cover object-center"
+            className="object-cover object-[30%_center] lg:object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-navy-950/20 lg:to-navy-950/80" />
           <div className="absolute inset-0 flex items-end lg:items-center justify-end">
