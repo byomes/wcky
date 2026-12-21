@@ -52,7 +52,7 @@ export default function AboutPage() {
             <div className="lg:col-span-1">
               <div className="relative aspect-[3/4] overflow-hidden mb-8">
                 <Image
-                  src="/images/Bill-RC.png"
+                  src="/images/Bill-about-2026.jpg"
                   alt="Dr. William C.K. Yomes"
                   fill
                   className="object-cover object-top"
